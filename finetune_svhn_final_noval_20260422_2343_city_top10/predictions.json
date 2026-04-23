@@ -1,0 +1,493 @@
+{
+  "run_name": "finetune_svhn_final_noval_20260422_2343_city_top10",
+  "predictions": [
+    {
+      "image_path": "/Users/gerevgenii/CV/lab2_number_detection/data/custom/city_photos/raw/фото для отправки/photo_13_2026-03-06_21-39-38.jpg",
+      "annotated_path": "/Users/gerevgenii/CV/lab2_number_detection/artifacts/city_inference/finetune_svhn_final_noval_20260422_2343_city_top10/images/фото для отправки/photo_13_2026-03-06_21-39-38.jpg",
+      "num_detections": 2,
+      "detections": [
+        {
+          "box_index": 0,
+          "xyxy": [
+            1.720855712890625,
+            860.2500610351562,
+            91.09390258789062,
+            964.8307495117188
+          ],
+          "confidence": 0.8216273188591003,
+          "class_id": 0
+        },
+        {
+          "box_index": 1,
+          "xyxy": [
+            127.62884521484375,
+            697.61083984375,
+            170.46746826171875,
+            778.2265625
+          ],
+          "confidence": 0.3979775905609131,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "image_path": "/Users/gerevgenii/CV/lab2_number_detection/data/custom/city_photos/raw/фото для отправки/photo_15_2026-03-06_21-39-38.jpg",
+      "annotated_path": "/Users/gerevgenii/CV/lab2_number_detection/artifacts/city_inference/finetune_svhn_final_noval_20260422_2343_city_top10/images/фото для отправки/photo_15_2026-03-06_21-39-38.jpg",
+      "num_detections": 5,
+      "detections": [
+        {
+          "box_index": 0,
+          "xyxy": [
+            245.53634643554688,
+            331.0504150390625,
+            332.6485290527344,
+            436.3695068359375
+          ],
+          "confidence": 0.647932767868042,
+          "class_id": 0
+        },
+        {
+          "box_index": 1,
+          "xyxy": [
+            606.6912231445312,
+            385.1668701171875,
+            676.0858764648438,
+            450.7508544921875
+          ],
+          "confidence": 0.573333740234375,
+          "class_id": 0
+        },
+        {
+          "box_index": 2,
+          "xyxy": [
+            419.53497314453125,
+            567.9404907226562,
+            500.2247314453125,
+            787.1215209960938
+          ],
+          "confidence": 0.4150277078151703,
+          "class_id": 0
+        },
+        {
+          "box_index": 3,
+          "xyxy": [
+            196.72341918945312,
+            604.33056640625,
+            335.2314758300781,
+            684.9093017578125
+          ],
+          "confidence": 0.22647957503795624,
+          "class_id": 0
+        },
+        {
+          "box_index": 4,
+          "xyxy": [
+            103.02973937988281,
+            428.3021240234375,
+            132.873779296875,
+            485.2308349609375
+          ],
+          "confidence": 0.20542263984680176,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "image_path": "/Users/gerevgenii/CV/lab2_number_detection/data/custom/city_photos/raw/фото для отправки/photo_21_2026-03-06_21-39-38.jpg",
+      "annotated_path": "/Users/gerevgenii/CV/lab2_number_detection/artifacts/city_inference/finetune_svhn_final_noval_20260422_2343_city_top10/images/фото для отправки/photo_21_2026-03-06_21-39-38.jpg",
+      "num_detections": 3,
+      "detections": [
+        {
+          "box_index": 0,
+          "xyxy": [
+            521.03662109375,
+            926.00341796875,
+            593.905517578125,
+            1066.1326904296875
+          ],
+          "confidence": 0.6376702189445496,
+          "class_id": 0
+        },
+        {
+          "box_index": 1,
+          "xyxy": [
+            322.93255615234375,
+            193.7105712890625,
+            416.23980712890625,
+            322.25396728515625
+          ],
+          "confidence": 0.24107500910758972,
+          "class_id": 0
+        },
+        {
+          "box_index": 2,
+          "xyxy": [
+            38.38392639160156,
+            868.1282958984375,
+            244.97998046875,
+            1161.9903564453125
+          ],
+          "confidence": 0.22952906787395477,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "image_path": "/Users/gerevgenii/CV/lab2_number_detection/data/custom/city_photos/raw/фото для отправки/photo_22_2026-03-06_21-39-38.jpg",
+      "annotated_path": "/Users/gerevgenii/CV/lab2_number_detection/artifacts/city_inference/finetune_svhn_final_noval_20260422_2343_city_top10/images/фото для отправки/photo_22_2026-03-06_21-39-38.jpg",
+      "num_detections": 7,
+      "detections": [
+        {
+          "box_index": 0,
+          "xyxy": [
+            799.26953125,
+            52.56062316894531,
+            908.092041015625,
+            192.48626708984375
+          ],
+          "confidence": 0.9046152830123901,
+          "class_id": 0
+        },
+        {
+          "box_index": 1,
+          "xyxy": [
+            917.775390625,
+            52.8895263671875,
+            1027.8172607421875,
+            196.38616943359375
+          ],
+          "confidence": 0.8861597776412964,
+          "class_id": 0
+        },
+        {
+          "box_index": 2,
+          "xyxy": [
+            512.9627075195312,
+            226.8790283203125,
+            556.7572631835938,
+            312.285400390625
+          ],
+          "confidence": 0.7383025288581848,
+          "class_id": 0
+        },
+        {
+          "box_index": 3,
+          "xyxy": [
+            660.6142578125,
+            49.7269287109375,
+            789.572998046875,
+            187.5416259765625
+          ],
+          "confidence": 0.6783385872840881,
+          "class_id": 0
+        },
+        {
+          "box_index": 4,
+          "xyxy": [
+            573.17138671875,
+            47.96513366699219,
+            648.44091796875,
+            184.98626708984375
+          ],
+          "confidence": 0.568465530872345,
+          "class_id": 0
+        },
+        {
+          "box_index": 5,
+          "xyxy": [
+            694.8121337890625,
+            230.93109130859375,
+            774.2296142578125,
+            319.52691650390625
+          ],
+          "confidence": 0.5471755862236023,
+          "class_id": 0
+        },
+        {
+          "box_index": 6,
+          "xyxy": [
+            393.0574035644531,
+            193.8856201171875,
+            502.0816955566406,
+            310.15521240234375
+          ],
+          "confidence": 0.3314710855484009,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "image_path": "/Users/gerevgenii/CV/lab2_number_detection/data/custom/city_photos/raw/фото для отправки/photo_3_2026-03-06_21-39-38.jpg",
+      "annotated_path": "/Users/gerevgenii/CV/lab2_number_detection/artifacts/city_inference/finetune_svhn_final_noval_20260422_2343_city_top10/images/фото для отправки/photo_3_2026-03-06_21-39-38.jpg",
+      "num_detections": 4,
+      "detections": [
+        {
+          "box_index": 0,
+          "xyxy": [
+            720.0,
+            451.37518310546875,
+            720.0,
+            598.9993286132812
+          ],
+          "confidence": 0.39076992869377136,
+          "class_id": 0
+        },
+        {
+          "box_index": 1,
+          "xyxy": [
+            575.5960693359375,
+            178.448486328125,
+            610.1673583984375,
+            260.87310791015625
+          ],
+          "confidence": 0.2794325649738312,
+          "class_id": 0
+        },
+        {
+          "box_index": 2,
+          "xyxy": [
+            517.2913208007812,
+            178.5374755859375,
+            545.0980834960938,
+            258.3751220703125
+          ],
+          "confidence": 0.2753466069698334,
+          "class_id": 0
+        },
+        {
+          "box_index": 3,
+          "xyxy": [
+            1089.264892578125,
+            450.9990234375,
+            1146.402587890625,
+            597.6644287109375
+          ],
+          "confidence": 0.21675948798656464,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "image_path": "/Users/gerevgenii/CV/lab2_number_detection/data/custom/city_photos/raw/фото для отправки/photo_4_2026-03-06_21-39-38.jpg",
+      "annotated_path": "/Users/gerevgenii/CV/lab2_number_detection/artifacts/city_inference/finetune_svhn_final_noval_20260422_2343_city_top10/images/фото для отправки/photo_4_2026-03-06_21-39-38.jpg",
+      "num_detections": 1,
+      "detections": [
+        {
+          "box_index": 0,
+          "xyxy": [
+            644.933349609375,
+            559.61572265625,
+            408.602294921875,
+            644.933349609375
+          ],
+          "confidence": 0.47001922130584717,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "image_path": "/Users/gerevgenii/CV/lab2_number_detection/data/custom/city_photos/raw/фото для отправки/photo_5_2026-03-06_21-39-38.jpg",
+      "annotated_path": "/Users/gerevgenii/CV/lab2_number_detection/artifacts/city_inference/finetune_svhn_final_noval_20260422_2343_city_top10/images/фото для отправки/photo_5_2026-03-06_21-39-38.jpg",
+      "num_detections": 3,
+      "detections": [
+        {
+          "box_index": 0,
+          "xyxy": [
+            347.5902099609375,
+            403.391357421875,
+            455.1629638671875,
+            528.7237548828125
+          ],
+          "confidence": 0.4434743821620941,
+          "class_id": 0
+        },
+        {
+          "box_index": 1,
+          "xyxy": [
+            84.00494384765625,
+            953.8900146484375,
+            116.76458740234375,
+            1060.5181884765625
+          ],
+          "confidence": 0.36078107357025146,
+          "class_id": 0
+        },
+        {
+          "box_index": 2,
+          "xyxy": [
+            346.970947265625,
+            402.4820251464844,
+            457.0042724609375,
+            650.6702880859375
+          ],
+          "confidence": 0.2592761516571045,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "image_path": "/Users/gerevgenii/CV/lab2_number_detection/data/custom/city_photos/raw/фото для отправки/photo_6_2026-03-06_21-39-38.jpg",
+      "annotated_path": "/Users/gerevgenii/CV/lab2_number_detection/artifacts/city_inference/finetune_svhn_final_noval_20260422_2343_city_top10/images/фото для отправки/photo_6_2026-03-06_21-39-38.jpg",
+      "num_detections": 4,
+      "detections": [
+        {
+          "box_index": 0,
+          "xyxy": [
+            394.634765625,
+            710.9490966796875,
+            433.385009765625,
+            720.0
+          ],
+          "confidence": 0.497822642326355,
+          "class_id": 0
+        },
+        {
+          "box_index": 1,
+          "xyxy": [
+            525.023681640625,
+            437.2368469238281,
+            605.513427734375,
+            597.338134765625
+          ],
+          "confidence": 0.4534393548965454,
+          "class_id": 0
+        },
+        {
+          "box_index": 2,
+          "xyxy": [
+            42.283416748046875,
+            762.8419189453125,
+            118.14517211914062,
+            956.3328857421875
+          ],
+          "confidence": 0.3242908716201782,
+          "class_id": 0
+        },
+        {
+          "box_index": 3,
+          "xyxy": [
+            349.7486572265625,
+            709.129638671875,
+            384.4312744140625,
+            753.892822265625
+          ],
+          "confidence": 0.25833794474601746,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "image_path": "/Users/gerevgenii/CV/lab2_number_detection/data/custom/city_photos/raw/фото для отправки/photo_7_2026-03-06_21-39-38.jpg",
+      "annotated_path": "/Users/gerevgenii/CV/lab2_number_detection/artifacts/city_inference/finetune_svhn_final_noval_20260422_2343_city_top10/images/фото для отправки/photo_7_2026-03-06_21-39-38.jpg",
+      "num_detections": 3,
+      "detections": [
+        {
+          "box_index": 0,
+          "xyxy": [
+            203.70599365234375,
+            684.5661010742188,
+            252.63482666015625,
+            784.5556030273438
+          ],
+          "confidence": 0.4765595495700836,
+          "class_id": 0
+        },
+        {
+          "box_index": 1,
+          "xyxy": [
+            112.51593017578125,
+            889.9383544921875,
+            160.5504150390625,
+            965.1834716796875
+          ],
+          "confidence": 0.33426687121391296,
+          "class_id": 0
+        },
+        {
+          "box_index": 2,
+          "xyxy": [
+            92.05207824707031,
+            904.217529296875,
+            146.81349182128906,
+            965.518310546875
+          ],
+          "confidence": 0.25714418292045593,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "image_path": "/Users/gerevgenii/CV/lab2_number_detection/data/custom/city_photos/raw/фото для отправки/photo_9_2026-03-06_21-39-38.jpg",
+      "annotated_path": "/Users/gerevgenii/CV/lab2_number_detection/artifacts/city_inference/finetune_svhn_final_noval_20260422_2343_city_top10/images/фото для отправки/photo_9_2026-03-06_21-39-38.jpg",
+      "num_detections": 6,
+      "detections": [
+        {
+          "box_index": 0,
+          "xyxy": [
+            652.0249633789062,
+            432.6981201171875,
+            697.1748657226562,
+            498.8636474609375
+          ],
+          "confidence": 0.3291509747505188,
+          "class_id": 0
+        },
+        {
+          "box_index": 1,
+          "xyxy": [
+            677.4227294921875,
+            429.6192626953125,
+            728.1483154296875,
+            509.7069091796875
+          ],
+          "confidence": 0.3115614056587219,
+          "class_id": 0
+        },
+        {
+          "box_index": 2,
+          "xyxy": [
+            405.72772216796875,
+            263.9915771484375,
+            456.61053466796875,
+            369.83154296875
+          ],
+          "confidence": 0.275357723236084,
+          "class_id": 0
+        },
+        {
+          "box_index": 3,
+          "xyxy": [
+            604.9481811523438,
+            425.28594970703125,
+            660.7623901367188,
+            499.90850830078125
+          ],
+          "confidence": 0.26539573073387146,
+          "class_id": 0
+        },
+        {
+          "box_index": 4,
+          "xyxy": [
+            559.3651123046875,
+            431.2845458984375,
+            607.6815185546875,
+            506.9058837890625
+          ],
+          "confidence": 0.23903025686740875,
+          "class_id": 0
+        },
+        {
+          "box_index": 5,
+          "xyxy": [
+            557.5430908203125,
+            435.497802734375,
+            601.4127197265625,
+            483.340576171875
+          ],
+          "confidence": 0.20349350571632385,
+          "class_id": 0
+        }
+      ]
+    }
+  ]
+}

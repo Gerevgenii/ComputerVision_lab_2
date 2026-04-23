@@ -1,0 +1,18 @@
+{
+  "run_name": "finetune_svhn_final_noval_20260422_2343",
+  "weights": "/Users/gerevgenii/CV/lab2_number_detection/runs/detect/experiments/finetune_svhn_final_noval_20260422_2343/weights/best.pt",
+  "data_yaml": "/Users/gerevgenii/CV/lab2_number_detection/data/processed/svhn_oneclass.yaml",
+  "split": "test",
+  "precision": 0.6501664515721371,
+  "recall": 0.6021051014136447,
+  "map50": 0.6069872058397265,
+  "map50_95": 0.22794238979502998,
+  "mean_iou": 0.6838359189441379,
+  "match_iou_thres": 0.5,
+  "evaluated_images": 2000,
+  "gt_boxes_total": 4010,
+  "pred_boxes_total": 12771,
+  "matched_boxes": 2572,
+  "target_acceptance_map50": 0.6,
+  "acceptance_passed": true
+}
